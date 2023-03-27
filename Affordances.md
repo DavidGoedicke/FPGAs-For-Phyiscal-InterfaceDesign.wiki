@@ -23,8 +23,9 @@ Historically FPGAs are often use in high speed data rate applications like netwo
 * What does fast data processing mean?
 *  Quick response
 *  Continues
-
 * How about small devices power concuption?
+
+Ultimatly FPGAs for interactive devices always become relevant and important in extreme applications. Be it low-latency applications, high and parrallel in- and out-put,or low-power devices. All of these applications areas can created problems for microcontrollers as they only perform one task at a time. 
 
 ### Example:
 https://www.ifixit.com/Teardown/HTC+Vive+Teardown/62213 HTC vive

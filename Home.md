@@ -6,12 +6,6 @@ This project explores FPGA accaleration capabilities from the perspective of an 
 
 1. [What are affordances of an FPGA for building interactive devices?](Affordances.md)
 2. [Conceptualizing Hardware and Software?](Diging-in-deeper.md)
-3. [Moving Ixe to an FPGA?]()
-   
-   2. [Tools and Environments?](Tools-and-Environments.md)
+3. [Moving Ixe to an FPGA?](IxE-HelloWorld.md)
+4. [Advanced Topics and future work?](Advanced-tools-and-topics.md)
      
-4. Example implementations
-   1.  With IceStudio and designing physical interaction
-   2.  With F4PGA and NNGen example model.
-   3.  Prototyping and testing very slow turn arround time
-   

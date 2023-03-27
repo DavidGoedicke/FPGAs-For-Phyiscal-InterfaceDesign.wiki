@@ -6,3 +6,9 @@
          1. [nngen (CNN/DNN inference)](https://github.com/NNgen/nngen)
          2. ...
          3. ...
+
+
+5. Example implementations
+   1.  With F4PGA and NNGen example model.
+   2.  Prototyping and testing very slow turn arround time
+   

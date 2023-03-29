@@ -10,6 +10,7 @@ Functional description of the MC code.
 
 Replication of the functionality in psuedo code Verilog.
 Detecting and executing actions on incoming serial data:
+
 ```verilog
 always @(posedge clk) begin
     if (data == 8'h4C) begin

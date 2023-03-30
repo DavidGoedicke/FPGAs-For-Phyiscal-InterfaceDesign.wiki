@@ -3,6 +3,7 @@
 It is important to remember that this technology was not orginially design to be a flexible piece of hardware where many small adjustments are possible. Hence, the tools and farmworks for working with these chips designed from a perspective of an electrical or hardware engineer, enabeling them to implement a certain behavior given a predefind requirment. The tool that we are using in this exsersice IceStudio is already much more tailourd towards experimentation, espeically when some standard components are included.  
 
 
+
 Conceptualizing Hardware and Software?
    1. What is available hardware? (price/performance/integration)
       1. What basic tooling exists?

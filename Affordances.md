@@ -4,7 +4,7 @@ Field Programmable Gate Arrays (FPGAs) are fundamentally different the microcont
 
 
 
-### Super Short technical History :
+### Super Short technical History:
  Altera released the first chips that carried the name Field Programmable Gate Array in the early 1980s (now owned by Intel). It was a critical technology for military and network communication through reconfigurable and highly parallel nature. 
 
  ### How to think about an FPGA?

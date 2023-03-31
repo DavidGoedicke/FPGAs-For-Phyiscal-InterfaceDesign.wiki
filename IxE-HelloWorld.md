@@ -3,7 +3,7 @@
 Writing Verilog `code` and configuring (programming) and FPGA is fundamentally different from programing an MCU. In this exsersize we replicate the behavior from the Arduino code from the [Nikolas Martelaro's Interaction Engine (IxE)](https://nikmart.github.io/papers/interactionEngine.pdf) with the [TinyFPGABx](https://tinyfpga.com/bx/guide.html)
 
 From the paper's abstract:
-```markdown
+```
 The Interaction Engine is a framework for prototyping interactive, connected devices based on widely available single-board Linux computers. With microcontrollers, networking, and modular open-source software, these modules enable interaction modalities such as audio, video, tangible, and digital interfaces to be embedded into forms that go beyond traditional computing.
 ```
 

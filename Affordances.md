@@ -27,7 +27,10 @@ The different components of an FPGA are then connected using a lattice that allo
 The truth table of the LUTs,  how the lattice interconnects, and initial values for the registers are the core part of what gets programmed onto an FPGA. These defined the behavior of the logic circuit.
 
 The final feature that we want to discuss here is the clock. The clock is a unique interconnected element of the FPGA that can connect easily to almost every element on the chip. For each `tick` (the clock signal going from LOW to HIGH), the output of LUTs is forwarded, and registers acquire new data.   
-This will become important later as most data is only evaluated when it is valid.` Remember this when seeing code like `always (posedge clk) begin`
+This will become important later as most data is only evaluated when it is valid. Remember this when seeing code like 
+```verilog
+always (posedge clk) begin
+```
 
 
 It is optional to understand these features for our purposes and experimentation, but it is essential to remember them as you work towards more complex implementations.

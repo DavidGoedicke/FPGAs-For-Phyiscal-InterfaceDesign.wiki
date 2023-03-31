@@ -2,7 +2,7 @@
 Field Programmable Gate Arrays (FPGAs) are fundamentally different the microcontrollers(MCU). While they look somewhat similar, the way they operate is fundamentally different. An MCU executes instructions for each core on the controller. We used Adafruit's `Metro Mini 328 V2` in this comparison. We will contrast the provided examples and their implementations more in the [IxE-Hello World](IxE-HelloWorld).  
 ![MetroMini](images/MetroMini.jpeg). vs.![TinyFPGABX](images/tinyfpgabx.jpg| width=100)
 
-<img src="https://github.com/DavidGoedicke/FPGAs-For-Phyiscal-InterfaceDesign/wiki/images/MetroMini.jpeg"  width="100" height="100">
+<img src="https://github.com/DavidGoedicke/FPGAs-For-Phyiscal-InterfaceDesign/wiki/images/MetroMini.jpeg" alt="MetroMini" width="250" >
 
 
 ### Super Short technical History :

@@ -17,7 +17,10 @@ Modern FPGAs also contain additional components, like memory cells that can stor
 One last important feature of FPGAs is the use of a clock and the difference between sequential and combinatorial logic. 
 
 LUTs by themself could only implement combinatorial logic. Given an input, the FPGA would produce an output. However, when dealing with streams of data is helpful to move data through the FPGA with the help of a clock. D-FlipFlops and registers are often terms used in the context. These are ways of storing and forwarding data through the FPGA. Their contents can be reset, changed, and passed to other logic cells or registers. 
-These elements act like waypoints for the data as it moves through the FPGA. In our example later, several defined registers. Look for `variables` are a `reg` like, e.g., `reg [7:0] output_value;`
+These elements act like waypoints for the data as it moves through the FPGA. In our example later, several defined registers. Look for `variables` are a `reg` like, e.g., 
+```verilog 
+reg [7:0] output_value;
+```
 
 The different components of an FPGA are then connected using a lattice that allows the different LUTs and registers to pass data between each other and to the input and output pins. 
 

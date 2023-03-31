@@ -8,4 +8,3 @@ This project explores FPGA acceleration capabilities from the perspective of int
 2. [Moving Ixe to an FPGA?](IxE-HelloWorld)
 3. [Conceptualizing Hardware and Software?](Diging-in-deeper)
 4. [Advanced Topics and future work?](Advanced-tools-and-topics)
-     

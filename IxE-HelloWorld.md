@@ -4,7 +4,8 @@ Writing Verilog `code` and configuring (programming) and FPGA is fundamentally d
 
 From the paper's abstract:
 ```markdown
-The Interaction Engine is a framework for prototyping interactive, connected devices based on widely available single-board Linux computers. With microcontrollers, networking, and modular open-source software, these modules enable interaction modalities such as audio, video, tangible, and digital interfaces to be embedded into forms that go beyond traditional computing.```
+The Interaction Engine is a framework for prototyping interactive, connected devices based on widely available single-board Linux computers. With microcontrollers, networking, and modular open-source software, these modules enable interaction modalities such as audio, video, tangible, and digital interfaces to be embedded into forms that go beyond traditional computing.
+```
 
 The bases of the project is the combination of an Arduino with a RaspberyPi over USB as shown below.
 ![Arduino based Setup](images/ixe_arduino.png)

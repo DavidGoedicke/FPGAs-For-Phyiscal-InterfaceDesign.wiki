@@ -1,10 +1,10 @@
 ## Whats is Ixe?
 
-Writing Verilog `code` and configuring (programming) and FPGA is fundamentally different from programing an MCU. In this exsersize we replicate the behavior from the Arduino code from the [Nikolas Martelaro's Interaction Engine (IxE)](https://nikmart.github.io/papers/interactionEngine.pdf) with the [TinyFPGABx](https://tinyfpga.com/bx/guide.html)
+Writing Verilog `code` and configuring (programming) and FPGA fundamentally differs from programming an MCU. In this exercise we replicate the behavior from the Arduino code from the [Nikolas Martelaro's Interaction Engine (IxE)](https://nikmart.github.io/papers/interactionEngine.pdf) with the [TinyFPGABx](https://tinyfpga.com/bx/guide.html)
 
 From the paper's abstract:
-```
-The Interaction Engine is a framework for prototyping interactive, connected devices based on widely available single-board Linux computers. With microcontrollers, networking, and modular open-source software, these modules enable interaction modalities such as audio, video, tangible, and digital interfaces to be embedded into forms that go beyond traditional computing.
+
+```The Interaction Engine is a framework for prototyping interactive, connected devices based on widely available single-board Linux computers. With microcontrollers, networking, and modular open-source software, these modules enable interaction modalities such as audio, video, tangible, and digital interfaces to be embedded into forms that go beyond traditional computing.
 ```
 
 The bases of the project is the combination of an Arduino with a RaspberyPi over USB as shown below.
@@ -14,11 +14,11 @@ to this:
 
 ## What is the Ardunios task?
 
-In the starting example the arduino fullfills two functions.
+In the starting example, the Arduino fulfills two functions.
 
-First, it listens to the serial port that is connected to the RaspberryPi and turns its LED `on` when it recieves an `H` character. (And `off` if anythingelse is recieved.)
+First, it listens to the serial port that is connected to the Raspberry Pi and turns its LED `on` when it receives an `H` character. (And `off` if anything else is received.)
 ```c
-// read the character we recieve on the serial port from the RPi
+// read the character we receive on the serial port from the RPi
   if(Serial.available()) {
     inChar = (char)Serial.read();
   }

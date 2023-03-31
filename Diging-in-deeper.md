@@ -27,3 +27,13 @@ Conceptualizing Hardware and Software?
       2. Where to find it?
    6. Test driven development?
       1. How does this not fit to interactive device design?
+
+
+
+## How do we know it works?
+Testing procederer for Arduino vs. FPGAs:
+
+### Simulation
+Arduino early examples
+FPGAs RTL simulation.
+    Writing example data. 

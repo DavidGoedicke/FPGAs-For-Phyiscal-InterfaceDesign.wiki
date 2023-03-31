@@ -54,11 +54,11 @@ First we handle the incoming serial-data.
 
 In IceStudio it looks like this:
 ![Final Incoming Data Handler](images/ixe_fpga_Incoming.jpg)
-On the left side we select the pin through which the recieviong serial port connects to the RaspberryPi. The pin is connected to a serial interface that converts the serial data into one byte of data. This data byte then is compared against a value that represents the chacter `H`, which is `0x4C` in the heaxadecimal system. If that is the case we turn on the light py turning the output `exec` to `1`.  In any other case we turn it to `0`. 
+On the left side we select the pin through which the recieviong serial port connects to the RaspberryPi. The pin is connected to a serial interface that converts the serial data into one byte of data. This data byte then is compared against a value that represents the chacter `H`, which is `0x48` in the heaxadecimal system. If that is the case we turn on the light py turning the output `exec` to `1`.  In any other case we turn it to `0`. 
 
 ```verilog
 always @(posedge clk) begin
-    if (data == 8'h4C) begin
+    if (data == 8'h48) begin
         // trigger output if values match
         exec = 1;  
     end else begin
@@ -68,32 +68,36 @@ always @(posedge clk) begin
 end
 ```
 
+The second part of the code below handles the button input. It can be seen in the picture below:
+![Final Outgoing Data Handler](images/ixe_fpga_Outgoing.jpg)
+From left to right the folloiwing things happen. 
+1. The input PIN is selected. In our case it is `PIN_15`.
+2. The selected pin is is pulled HIGH ([Similar to how that works in an Arduino](https://docs.arduino.cc/built-in-examples/digital/InputPullupSerial))
+3. The signal gets cleaned up by [debouncing](https://www.microcontrollertips.com/debouncing-switches-in-hardware-and-software-faq/). 
+4. The verilog code(also shown below) then detects if there was a state change in the button and sets a register with outgoing data to a specific data, while also pulling `txmit` high for one clock cycle. 
+5. This causes the attached serial driver to send data out over the selected sends port on `PIN_24`. 
 
-Sending data based on an a sensor:
+
 ```verilog
-reg [7:0] register_value;
+reg [7:0] output_value;
+reg last_button_state;
+
 
 always @(posedge clk) begin
-    if (button) begin
-        register_value <= 8'h62;// ASCII 'b'
+    if (button==1'b1 && last_button_state==1'b0) begin
+        last_button_state<=1;
+        output_value <= 8'h44;// ASCII 'D'
+        txmit=1;
+    end else if (button==1'b0 && last_button_state==1'b1) begin
+        last_button_state<=0;
+        output_value <=8'h4C;// ASCII 'L'
         txmit=1;
     end else begin
         txmit=0;
     end
 end
-  
-assign data = register_value;
+
+assign data = output_value;
 ```
 
-
-
-## How do we know it works?
-Testing procederer for Arduino vs. FPGAs:
-
-### Simulation
-Arduino early examples
-FPGAs RTL simulation.
-    Writing example data. 
-
 ## Summary and next steps.
-Working comparison

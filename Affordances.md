@@ -9,7 +9,7 @@ Field Programmable Gate Arrays (FPGAs) are fundamentally different the microcont
 
  ### How to think about an FPGA?
 
-The core element of an FPGA is a lookup table (LUT), which can be programmed to change how multiple inputs of binary state `wires` relay to one output. These are often represented as [truth tables](https://en.wikipedia.org/wiki/Truth_table) and act as various combinations of [logical gates](https://en.wikipedia.org/wiki/Logic_gate). 
+The core element of an FPGA is not a [processor](https://en.wikipedia.org/wiki/Microcontroller) but many lookup tables (LUT), which can be programmed to change how multiple inputs of binary state `wires` relay to one output. These are often represented as [truth tables](https://en.wikipedia.org/wiki/Truth_table) and act as various combinations of [logical gates](https://en.wikipedia.org/wiki/Logic_gate). 
 
 Modern implementations of LUTs are combined into logic cells with additional features like carry-over wires that make interconnection for special applications easier. 
 Modern FPGAs also contain additional components, like memory cells that can store data, co-processors (particularly useful to compute floating-point math), and many more.  
